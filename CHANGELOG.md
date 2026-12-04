@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.10.4](https://github.com/puppetlabs/vmpooler-deployment/tree/3.10.4) (2026-12-04)
+
+[Full Changelog](https://github.com/puppetlabs/vmpooler-deployment/compare/3.10.3...3.10.4)
+
+**Merged pull requests:**
+
+- P4DEVOPS-17258 Make the manager Deployment strategy configurable [\#184](https://github.com/puppetlabs/vmpooler-deployment/pull/184) ([Ramesh7](https://github.com/Ramesh7))
+
 ## [3.10.3](https://github.com/puppetlabs/vmpooler-deployment/tree/3.10.3) (2026-03-19)
 
 [Full Changelog](https://github.com/puppetlabs/vmpooler-deployment/compare/3.10.2...3.10.3)
