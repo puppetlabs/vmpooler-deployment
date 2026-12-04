@@ -73,6 +73,11 @@ api:
       memory: 4Gi
 
 manager:
+  # Deployment strategy for the manager. Defaults to Recreate so that two
+  # managers never run against the same Redis during a rollout. Override with
+  # e.g. `type: RollingUpdate` only if overlapping managers are acceptable.
+  strategy:
+    type: Recreate
   resources:
     requests:
       cpu: 4000m

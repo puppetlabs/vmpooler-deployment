@@ -6,7 +6,7 @@ jobs:
   test:
     name: Test Helm Chart
     if: contains(github.event.pull_request.labels.*.name, 'documentation') != true
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout code
         uses: actions/checkout@v3
