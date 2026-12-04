@@ -17,7 +17,7 @@ spec:
     matchLabels:
       app: {{ $fullName }}-manager
   strategy:
-    type: Recreate
+    {{- toYaml .Values.manager.strategy | nindent 4 }}
   template:
     metadata:
       labels:
